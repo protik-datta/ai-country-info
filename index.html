@@ -1,0 +1,157 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Country Info Explorer Example</title>
+    <link rel="stylesheet" href="style.css"/>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="top">
+        <div class="brand">
+          <div class="logo">🌐</div>
+          <div>
+            <div class="title">AI Country Info Explorer</div>
+            <div class="subtitle">
+              Search any country — overview, weather, news & facts
+            </div>
+          </div>
+        </div>
+        <div class="search">
+          <input
+            type="text"
+            placeholder="Type country name (e.g. Bangladesh)"
+            class="searchInput"
+          />
+          <button class="searchBtn">Search</button>
+        </div>
+      </div>
+
+      <div class="grid">
+
+        <div class="main-card">
+          <div class="header-card">
+            <div class="flag">
+              <img
+                src="https://flagcdn.com/w320/bd.png"
+                alt="Bangladesh Flag"
+              />
+            </div>
+            <div>
+              <div class="country-name">
+                Bangladesh <span class="country-code">(BD)</span>
+              </div>
+              <div class="meta">
+                Capital — Dhaka · Region — Asia · Population — 170,000,000
+              </div>
+              <div class="chips">
+                <div class="chip">Time zone: GMT+6</div>
+                <div class="chip">Driving: Left</div>
+                <div class="chip">Area: 147,570 km²</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-grid">
+            <div class="info-chip">
+              <div class="k">Official Name</div>
+              <div class="v">People's Republic of Bangladesh</div>
+            </div>
+            <div class="info-chip">
+              <div class="k">Capital</div>
+              <div class="v">Dhaka</div>
+            </div>
+            <div class="info-chip">
+              <div class="k">Languages</div>
+              <div class="v">Bengali (Bangla)</div>
+            </div>
+            <div class="info-chip">
+              <div class="k">Currency</div>
+              <div class="v">Bangladeshi Taka (৳)</div>
+            </div>
+          </div>
+
+          <div class="cards">
+
+            <div class="card">
+              <h3>Geography</h3>
+              <div class="small-list">
+                <div>Coordinates: 23.6850° N, 90.3563° E</div>
+                <div>Borders: India, Myanmar</div>
+                <div>Map: <a href="#" target="_blank">Open in Maps</a></div>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>Currency & Codes</h3>
+              <div class="small-list">
+                <div>ISO Code: BGD</div>
+                <div>Calling code: +880</div>
+                <div>Currency symbol: ৳</div>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>Quick Facts</h3>
+              <div class="small-list">
+                <div>Population rank: 8th</div>
+                <div>Internet TLD: .bd</div>
+                <div>Independent: 1971</div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="summary">
+            <h3>AI Summary</h3>
+            <p>
+              A short generated summary about Bangladesh: Bangladesh is a South
+              Asian country known for its rivers, vibrant culture, and dense
+              population. The capital Dhaka is a major commercial and cultural
+              hub.
+            </p>
+          </div>
+
+          <div class="news">
+            <h3>Latest News</h3>
+
+            <div class="news-list">
+
+              <div class="news-item">
+                <div class="news-thumb">
+                  <img src="https://via.placeholder.com/84x58" alt="News" class="news-img" data-url="./di"/>
+                </div>
+                <div class="news-body">
+                  <div class="n-title">
+                    Bangladesh hosts major tech conference
+                  </div>
+                  <div class="n-src">TechDaily · 2h ago</div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <aside class="side">
+
+          <div class="panel">
+            <h3>Current Weather</h3>
+            <div class="weather-big">
+              <div class="weather-icon">☁️</div>
+              <div class="weatherData">
+                <div class="temp">28°C</div>
+                <div class="small">Cloudy · Feels like 30°C</div>
+                <div class="small">Humidity 78% · Wind 14 km/h</div>
+              </div>
+            </div>
+          </div>
+
+        </aside>
+      </div>
+    </div>
+  </body>
+  <script src="countryData.js"></script>
+  <script src="weatherData.js"></script>
+  <script src="newsData.js"></script>
+</html>

@@ -1,0 +1,282 @@
+:root {
+  --bg: #ffffff;
+  --card: #f7f8fa;
+  --muted: #6b7280;
+  --accent: #0f172a;
+  --glass: rgba(15, 23, 42, 0.06);
+  --radius: 14px;
+  --gap: 18px;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 28px;
+  background: var(--bg);
+  color: var(--accent);
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  display: flex;
+  justify-content: center;
+}
+
+.wrap {
+  max-width: 1100px;
+  width: 100%;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 54px;
+  height: 54px;
+  background: linear-gradient(135deg, #eef2ff, #e6f5ff);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.title {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--card);
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(12, 24, 48, 0.04);
+}
+
+.search input {
+  border: 0;
+  outline: none;
+  background: transparent;
+  font-size: 15px;
+  padding: 8px 6px;
+  min-width: 260px;
+}
+
+.search button {
+  background: #0b5cff;
+  color: white;
+  border: 0;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: var(--gap);
+}
+
+.main-card {
+  background: linear-gradient(180deg, white, #fbfdff);
+  border-radius: var(--radius);
+  padding: 18px;
+  box-shadow: 0 8px 34px rgba(12, 24, 48, 0.06);
+}
+
+.header-card {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.flag img {
+  width: 120px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.country-name {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.country-code {
+  font-weight: 500;
+  color: var(--muted);
+  font-size: 13px;
+  margin-left: 8px;
+}
+
+.meta {
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.chip {
+  background: #fbfbfb;
+  border: 1px solid #eef2f6;
+  padding: 8px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.info-chip {
+  background: var(--glass);
+  padding: 12px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.info-chip .k {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.info-chip .v {
+  font-weight: 700;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 6px 18px rgba(12, 24, 48, 0.04);
+  min-height: 120px;
+}
+
+.card h3 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+}
+
+.small-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.small-list a {
+  text-decoration: none;
+  color: #0b5cff;
+}
+
+.news-list {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.news-item {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.news-thumb img {
+  width: 84px;
+  height: 58px;
+  border-radius: 8px;
+}
+
+.news-body .n-title {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.news-body .n-src {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.side {
+  position: relative;
+}
+
+.side .panel {
+  background: linear-gradient(180deg, #fff, #fbfdff);
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 8px 24px rgba(12, 24, 48, 0.06);
+}
+
+.weather-big {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.weather-icon {
+  width: 62px;
+  height: 62px;
+  background: #f8fafc;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+}
+
+.temp {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.small {
+  font-size: 13px;
+  color: var(--muted);
+}
